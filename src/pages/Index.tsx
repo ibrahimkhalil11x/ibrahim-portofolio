@@ -26,7 +26,7 @@ const Index = () => {
       <footer className="py-8 bg-card/50 border-t border-border/50">
         <div className="container mx-auto px-6 text-center">
           <p className="text-muted-foreground">
-            © 2025 Ibrahim Khalil
+            © 2026 Ibrahim Khalil
           </p>
         </div>
       </footer>
