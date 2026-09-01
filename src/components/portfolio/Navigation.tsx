@@ -1,11 +1,19 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Home, User, Briefcase, Code, Mail } from "lucide-react";
+import { Menu, X, Home, User, Briefcase, Code, Mail, Moon, SunMedium } from "lucide-react";
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [isDark, setIsDark] = useState(() => {
+    if (typeof window === "undefined") return false;
+
+    const storedTheme = window.localStorage.getItem("theme");
+    if (storedTheme) return storedTheme === "dark";
+
+    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+  });
 
   const navItems = [
     { id: "home", label: "Home", icon: Home },
@@ -15,6 +23,12 @@ const Navigation = () => {
     { id: "projects", label: "Projects", icon: Code },
     { id: "contact", label: "Contact", icon: Mail }
   ];
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", isDark);
+    document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+    window.localStorage.setItem("theme", isDark ? "dark" : "light");
+  }, [isDark]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -80,6 +94,15 @@ const Navigation = () => {
                 </Button>
               );
             })}
+
+            <button
+              type="button"
+              aria-label="Toggle color theme"
+              onClick={() => setIsDark((prev) => !prev)}
+              className="ml-2 flex h-10 w-10 items-center justify-center rounded-full border border-border bg-background text-foreground shadow-md transition-transform duration-300 hover:scale-105"
+            >
+              {isDark ? <SunMedium size={16} /> : <Moon size={16} />}
+            </button>
           </div>
         </div>
       </nav>

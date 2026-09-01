@@ -19,12 +19,14 @@ const AboutSection = () => {
       school: "Higher Institute of Computer Science of Mahdia",
       period: "2023 - 2026",
       location: "Mahdia, Tunisie",
+      description: "Computer Science graduate, with a focus on software engineering, web & mobile development, and cloud computing.",
     },
     {
-      title: "Bachelor's Degree in Computer Science",
+      title: "Baccalaureate in Computer Science",
       school: "Bou-Argoub Secondary School",
-      period: "2023",
+      period: "2022-2023",
       location: "Bou-Argoub, Nabeul, Tunisie",
+      description: "Grade 15.17/20, with honors.",
     },
   ];
 
@@ -96,6 +98,11 @@ intelligent user experience.
                       <div className="text-sm text-muted-foreground mt-1">
                         {e.school} | {e.period} | {e.location}
                       </div>
+                      {e.description && (
+                        <div className="mt-2 text-sm text-foreground/90">
+                          {e.description}
+                        </div>
+                      )}
                     </div>
                   </div>
                 ))}
