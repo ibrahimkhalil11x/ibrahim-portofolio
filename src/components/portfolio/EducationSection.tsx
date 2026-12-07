@@ -8,10 +8,10 @@ const EducationSection = () => {
   
   const education = [
     {
-      degree: "Master Professionnel en Ingénierie du Logiciel - Open Source (MP2L)",
+      degree: "Professional Master's Degree in Software Engineering - Open Source (MP2L)",
       field: "Software Engineering",
       institution: "Université Virtuelle de Tunis (UVT)",
-      period: "2026 - en cours",
+      period: "2026 - Currently studying",
       type: "Master's",
       icon: "🎓"
     },
