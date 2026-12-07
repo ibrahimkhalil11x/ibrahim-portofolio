@@ -15,6 +15,13 @@ const AboutSection = () => {
 
   const education = [
     {
+      title: "Master Professionnel en Ingénierie du Logiciel - Open Source (MP2L)",
+      school: "Université Virtuelle de Tunis (UVT)",
+      period: "2026 - en cours",
+      location: "Tunis, Tunisie",
+      description: "Open-source software engineering master's program.",
+    },
+    {
       title: "Bachelor's Degree in Computer Science",
       school: "Higher Institute of Computer Science of Mahdia",
       period: "2023 - 2026",
@@ -46,7 +53,7 @@ const AboutSection = () => {
             <span className="gradient-text">About</span> Me
           </h2>
           <p className="text-muted-foreground max-w-3xl mx-auto text-lg leading-relaxed">
-          I'm Ibrahim Khalil, a graduate with a Bachelor's degree in Computer Science, passionate about software
+          I'm Ibrahim Khalil, a graduate with a Bachelor's degree in Computer Science and a student in the Master Professionnel en Ingénierie du Logiciel - Open Source (MP2L), passionate about software
 development and emerging technologies. I aim to leverage my technical and problem-solving skills in
 innovative, real-world projects. Specialized in React development, mobile, and AI automation, I enjoy
 designing modern, intuitive, and user-friendly web and mobile applications that deliver a smooth and

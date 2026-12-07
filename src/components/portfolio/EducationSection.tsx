@@ -8,20 +8,28 @@ const EducationSection = () => {
   
   const education = [
     {
-      degree: "Professional Master's Degree",
-      field: "Information Systems and Knowledge Engineering", 
-      institution: "Faculty of Economics and Management of Nabeul",
-      period: "2021 - 2023",
+      degree: "Master Professionnel en Ingénierie du Logiciel - Open Source (MP2L)",
+      field: "Software Engineering",
+      institution: "Université Virtuelle de Tunis (UVT)",
+      period: "2026 - en cours",
       type: "Master's",
       icon: "🎓"
     },
     {
-      degree: "Bachelor's Degree",
-      field: "Applied Computer Science",
-      institution: "Faculty of Economics and Management of Nabeul", 
-      period: "2018 - 2021",
+      degree: "Bachelor's Degree in Computer Science",
+      field: "Computer Science",
+      institution: "Higher Institute of Computer Science of Mahdia",
+      period: "2023 - 2026",
       type: "Bachelor's",
       icon: "📚"
+    },
+    {
+      degree: "Baccalaureate in Computer Science",
+      field: "Computer Science",
+      institution: "Bou-Argoub Secondary School",
+      period: "2022 - 2023",
+      type: "Baccalaureate",
+      icon: "📖"
     }
   ];
 
