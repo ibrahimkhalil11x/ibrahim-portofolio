@@ -146,7 +146,7 @@ const HeroSection = () => {
                     <DropdownMenuItem
                       onClick={() =>
                         window.open(
-                          "https://drive.google.com/file/d/15Xv-WKfqJ7v0g_CgfIYDMHhbkaN71cOl/view?usp=drive_link",
+                          "https://drive.google.com/file/d/16dE0qJkjjMaPDN8p8aktL5D7A8BHaj0Z/view?usp=sharing",
                           "_blank"
                         )
                       }
@@ -158,7 +158,7 @@ const HeroSection = () => {
                     <DropdownMenuItem
                       onClick={() =>
                         window.open(
-                          "https://drive.google.com/file/d/16dE0qJkjjMaPDN8p8aktL5D7A8BHaj0Z/view?usp=drive_link",
+                          "https://drive.google.com/file/d/1B7wopMa5xS-4dPna8tbci4o2Oav6UhYD/view?usp=drive_link",
                           "_blank"
                         )
                       }
