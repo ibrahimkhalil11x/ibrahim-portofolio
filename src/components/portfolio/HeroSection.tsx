@@ -158,7 +158,7 @@ const HeroSection = () => {
                     <DropdownMenuItem
                       onClick={() =>
                         window.open(
-                          "https://drive.google.com/file/d/1B7wopMa5xS-4dPna8tbci4o2Oav6UhYD/view?usp=drive_link",
+                          "https://drive.google.com/file/d/1w5gJ4f2dGk49scaDZz71rjSbu2uAke9M/view?usp=sharing",
                           "_blank"
                         )
                       }
